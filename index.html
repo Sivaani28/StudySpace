@@ -1,0 +1,261 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudySpace | A Quiet Place to Grow</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="app-container">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+
+            <div class="brand">
+                <span class="brand-icon">✦</span>
+                <div>
+                    <h2>StudySpace</h2>
+                    <p>A QUIET PLACE TO GROW</p>
+                </div>
+            </div>
+
+            <nav class="sidebar-nav">
+                <a href="#tasks" class="nav-link active">Tasks</a>
+                <a href="#focus" class="nav-link">Focus Space</a>
+            </nav>
+
+            <div class="sidebar-decoration">
+                <div class="decoration-line"></div>
+                <p>Take your time.</p>
+                <p>Make it meaningful.</p>
+            </div>
+
+            <div class="sidebar-bottom">
+                <span>✧</span>
+                <p>One step at a time.</p>
+            </div>
+
+        </aside>
+
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content">
+
+            <!-- TASK WORKSPACE -->
+            <section class="tasks-section" id="tasks">
+
+                <header class="topbar">
+                    <div>
+                        <p class="eyebrow" id="current-date">YOUR DAILY WORKSPACE</p>
+                        <h1>Make progress, <span>your way.</span></h1>
+                    </div>
+
+                    <div class="topbar-decoration">
+                        <span class="golden-dot"></span>
+                        Stay consistent
+                    </div>
+                </header>
+
+
+                <!-- ADD TASK -->
+                <div class="add-task-panel">
+
+                    <div class="section-heading">
+                        <div>
+                            <p class="eyebrow">PLAN YOUR DAY</p>
+                            <h2>Add a new task</h2>
+                        </div>
+                    </div>
+
+                    <form id="task-form">
+
+                        <div class="form-group">
+                            <label for="task-title">TASK NAME</label>
+                            <input
+                                type="text"
+                                id="task-title"
+                                placeholder="What do you need to accomplish?"
+                                required
+                            >
+                        </div>
+
+                        <div class="form-row">
+
+                            <div class="form-group">
+                                <label for="task-date">DUE DATE</label>
+                                <input type="date" id="task-date">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="task-priority">PRIORITY</label>
+                                <select id="task-priority">
+                                    <option value="High">High</option>
+                                    <option value="Medium" selected>Medium</option>
+                                    <option value="Low">Low</option>
+                                </select>
+                            </div>
+
+                        </div>
+
+                        <button type="submit" class="gold-button" id="add-task-button">
+                            + Add task
+                        </button>
+
+                    </form>
+
+                </div>
+
+
+                <!-- TASK LIST -->
+                <div class="task-list-section">
+
+                    <div class="section-heading">
+                        <div>
+                            <p class="eyebrow">YOUR PERSONAL JOURNAL</p>
+                            <h2>Your tasks</h2>
+                        </div>
+
+                        <span class="task-count" id="task-count">0 tasks</span>
+                    </div>
+
+
+                    <div id="task-list">
+
+                        <div class="empty-state">
+                            <span>✧</span>
+                            <h3>Your space is waiting.</h3>
+                            <p>Add a task to begin your journey.</p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- FOCUS SPACE -->
+            <section class="focus-section" id="focus">
+
+                <div class="focus-background">
+
+                    <div class="focus-moon"></div>
+
+                    <div class="focus-petals">
+                        <span>✿</span>
+                        <span>✿</span>
+                        <span>✿</span>
+                        <span>✿</span>
+                        <span>✿</span>
+                        <span>✿</span>
+                        <span>✿</span>
+                        <span>✿</span>
+                        <span>✿</span>
+                        <span>✿</span>
+                    </div>
+
+                    <div class="focus-tree">
+                        <div class="tree-trunk"></div>
+                        <div class="tree-branches"></div>
+                        <div class="tree-crown crown-one"></div>
+                        <div class="tree-crown crown-two"></div>
+                        <div class="tree-crown crown-three"></div>
+                        <div class="tree-crown crown-four"></div>
+                        <div class="tree-crown crown-five"></div>
+                    </div>
+
+                    <div class="focus-lantern">
+                        <span></span>
+                    </div>
+
+                </div>
+
+
+                <div class="focus-content">
+
+                    <p class="eyebrow">YOUR LITTLE MOMENT OF PEACE</p>
+                    <h2>Find your focus.</h2>
+                    <p class="focus-description">
+                        Slow down, breathe and give yourself time to grow.
+                    </p>
+
+
+                    <!-- TIMER -->
+                    <div class="timer-card">
+
+                        <div class="timer-modes">
+
+                            <button
+                                type="button"
+                                class="timer-mode active"
+                                data-mode="study"
+                            >
+                                Study time
+                            </button>
+
+                            <button
+                                type="button"
+                                class="timer-mode"
+                                data-mode="break"
+                            >
+                                Break time
+                            </button>
+
+                        </div>
+
+
+                        <div class="timer-display" id="timer-display">
+                            00:00
+                        </div>
+
+                        <p class="timer-status" id="timer-status">
+                            Ready when you are.
+                        </p>
+
+
+                        <div class="timer-task-group">
+                            <label for="focus-task">WHAT WILL YOU WORK ON?</label>
+
+                            <select id="focus-task">
+                                <option value="">Choose a task</option>
+                            </select>
+                        </div>
+
+
+                        <div class="timer-controls">
+
+                            <button type="button" class="gold-button" id="timer-start">
+                                Start
+                            </button>
+
+                            <button type="button" class="timer-secondary" id="timer-reset">
+                                Reset
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <footer class="footer">
+                <p>StudySpace</p>
+                <span>Every little step counts.</span>
+            </footer>
+
+        </main>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
